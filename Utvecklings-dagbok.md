@@ -1,0 +1,1 @@
+Idag har jag börjat men min projektplan och är nästan klar med den. Jag kan ha tagit mig vatten över huvudet och överskattat min förmåga så till nästa vecka ska jag ha en färdig projektplan även om jag byter projekt. 
