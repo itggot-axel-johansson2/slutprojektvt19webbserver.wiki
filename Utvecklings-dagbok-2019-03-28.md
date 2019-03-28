@@ -1,0 +1,1 @@
+Idag har jag börjat på en projektplan och är nästan klar att börja jobba på projektet. Jag kan ha tagit vatten över huvudet så jag ska kolla på om jag måste byta projekt till nästa lektion eller om jag ska köra på detta.
